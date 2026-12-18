@@ -1,0 +1,6 @@
+{
+  "name": "Busly",
+  "description": "A colorful offline traffic-jam puzzle game. Clear buses and cars from the crowded parking lot to pick up every matching passenger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
